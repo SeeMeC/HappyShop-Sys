@@ -1,0 +1,6 @@
+@HappyShop.Api_HostAddress = http://localhost:5168
+
+GET {{HappyShop.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

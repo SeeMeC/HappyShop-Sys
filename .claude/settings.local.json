@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__postgres__query",
+      "Bash(which psql:*)",
+      "Bash(PGPASSWORD=postgres psql -h localhost -U postgres -d happy_shop_db -c \"SELECT 1 AS ok;\")",
+      "Read(//c/Users/xiangyichen/Desktop/HappyShop-Sys/$APPDATA/Claude/**)",
+      "Read(//c/Users/xiangyichen/Desktop/HappyShop-Sys/$HOME/.config/claude-code/**)",
+      "Bash(dotnet new:*)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/HappyShop.Api && dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL && dotnet add package BCrypt.Net-Next && dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer && dotnet add package Microsoft.EntityFrameworkCore.Design)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/HappyShop.Api && dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL --version 9.0.* && dotnet add package BCrypt.Net-Next && dotnet add package Microsoft.AspNetCore.Authentication.JwtBearer --version 9.0.* && dotnet add package Microsoft.EntityFrameworkCore.Design --version 9.0.*)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys && npm create vite@latest happyshop-web -- --template vue 2>&1)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/happyshop-web && npm install && npm install vue-router@4 pinia axios element-plus @element-plus/icons-vue 2>&1 | tail -5)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/HappyShop.Api && dotnet build 2>&1)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/HappyShop.Api && dotnet add package Swashbuckle.AspNetCore 2>&1 | tail -3)",
+      "Bash(dotnet build:*)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/happyshop-web && npx vite build 2>&1)",
+      "Bash(sleep 8 && curl -s http://localhost:5000/swagger/index.html -o /dev/null -w \"%{http_code}\" 2>&1)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/HappyShop.Api && dotnet remove package Swashbuckle.AspNetCore 2>&1 | tail -3)",
+      "Bash(dotnet run:*)",
+      "Bash(sleep 8 && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/api/category 2>&1)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/api/category 2>&1)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173 2>&1)",
+      "Bash(PGPASSWORD=admin psql -h localhost -U postgres -d happy_shop_db -c \"UPDATE users SET role='admin' WHERE username='admin';\" 2>&1)",
+      "Bash(taskkill //F //IM \"HappyShop.Api.exe\" 2>&1; sleep 2 && dotnet build 2>&1 | tail -5)",
+      "Bash(sleep 8 && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/api/category)",
+      "Bash(sleep 12 && curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5000/api/category)",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/register -H \"Content-Type: application/json\" -d '{\"username\":\"test2\",\"email\":\"test2@test.com\",\"password\":\"123456\"}' 2>&1)",
+      "Bash(cd /c/Users/xiangyichen/Desktop/HappyShop-Sys/happyshop-web && npm install vue-i18n@9 2>&1 | tail -3)",
+      "Bash(taskkill //F //IM \"HappyShop.Api.exe\" 2>/dev/null; taskkill //F //IM \"node.exe\" 2>/dev/null; sleep 1 && echo \"done\")",
+      "Bash(cd \"C:\\\\Users\\\\xiangyichen\\\\Desktop\\\\HappyShop-Sys\\\\HappyShop.Api\" && dotnet add package Swashbuckle.AspNetCore)",
+      "Bash(cd \"C:\\\\Users\\\\xiangyichen\\\\Desktop\\\\HappyShop-Sys\\\\HappyShop.Api\" && dotnet add package Microsoft.OpenApi)",
+      "Bash(cd \"C:\\\\Users\\\\xiangyichen\\\\Desktop\\\\HappyShop-Sys\\\\HappyShop.Api\" && dotnet remove package Microsoft.OpenApi && dotnet add package Microsoft.OpenApi --version 1.6.22)",
+      "Bash(cd \"C:\\\\Users\\\\xiangyichen\\\\Desktop\\\\HappyShop-Sys\\\\HappyShop.Api\" && dotnet remove package Microsoft.OpenApi && dotnet remove package Swashbuckle.AspNetCore && dotnet remove package Microsoft.AspNetCore.OpenApi && dotnet add package Swashbuckle.AspNetCore --version 6.9.0)",
+      "Bash(taskkill //f //im \"HappyShop.Api.exe\" 2>/dev/null; taskkill //f //im \"dotnet.exe\" 2>/dev/null; echo \"done\")"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "postgres"
+  ]
+}
